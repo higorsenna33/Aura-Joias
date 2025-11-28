@@ -1,0 +1,125 @@
+<html>
+   
+       
+      <style> 
+    
+    
+    body {
+                font-family: Arial, sans-serif;
+                background: #f2f2f2;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                
+            }
+    
+            .container {
+                background: #fff;
+                padding: 40px;
+                border-radius: 10px;
+                box-shadow: 0 0 10px rgba(0,0,0,0.1);
+                width: 100%;
+                max-width: 400px;
+            }
+    
+           
+    
+            form {
+                display: none;
+                margin-top: 20px;
+            }
+    
+            form.active {
+                display: block;
+            }
+    
+            input {
+                width: 100%;
+                padding: 12px;
+                margin: 8px 0;
+                border-radius: 5px;
+                border: 1px solid #ccc;
+            }
+    
+            button {
+                width: 100%;
+                padding: 12px;
+                background-color: #007BFF;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+                font-size: 16px;
+                margin-top: 10px;
+            }
+    
+            button:hover {
+                background-color: #0056b3;
+            }
+    
+            .toggle-link {
+                text-align: center;
+                margin-top: 15px;
+            }
+    
+            .toggle-link a {
+                color: #007BFF;
+                cursor: pointer;
+                text-decoration: none;
+            }
+    
+            .toggle-link a:hover {
+                text-decoration: underline;
+            }
+        </style>
+   
+    <body>
+    
+    <div class="container">
+        <h2 id="form-title">Login</h2>
+    
+        <!-- Formulário de Login -->
+        <form id="login-form" class="active">
+            <input type="email" placeholder="E-mail" required>
+            <input type="password" placeholder="Senha" required>
+            <button type="submit">Entrar</button>
+        </form>
+    
+        <!-- Formulário de Cadastro -->
+        <form id="register-form">
+            <input type="text" placeholder="Nome completo" required>
+            <input type="email" placeholder="E-mail" required>
+            <input type="password" placeholder="Senha" required>
+            <input type="password" placeholder="Confirmar senha" required>
+            <button type="submit">Cadastrar</button>
+        </form>
+    
+        <!-- Link para alternar entre Login e Cadastro -->
+        <div class="toggle-link">
+            <span id="toggle-text">Não tem uma conta? <a onclick="toggleForms()">Cadastre-se</a></span>
+        </div>
+    </div>
+    
+    <script>
+        function toggleForms() {
+            const loginForm = document.getElementById('login-form');
+            const registerForm = document.getElementById('register-form');
+            const formTitle = document.getElementById('form-title');
+            const toggleText = document.getElementById('toggle-text');
+    
+            if (loginForm.classList.contains('active')) {
+                loginForm.classList.remove('active');
+                registerForm.classList.add('active');
+                formTitle.textContent = 'Cadastro';
+                toggleText.innerHTML = 'Já tem uma conta? <a onclick="toggleForms()">Entrar</a>';
+            } else {
+                loginForm.classList.add('active');
+                registerForm.classList.remove('active');
+                formTitle.textContent = 'Login';
+                toggleText.innerHTML = 'Não tem uma conta? <a onclick="toggleForms()">Cadastre-se</a>';
+            }
+        }
+    </script>
+    
+    </body>
+</html>

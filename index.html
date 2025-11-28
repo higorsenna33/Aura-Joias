@@ -1,0 +1,222 @@
+
+<html>
+<head>
+
+<title>AURA Joias</title>
+
+<!-- Ícones Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #fff;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* NAV SUPERIOR */
+    nav {
+        background-color: #000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 25px;
+        padding: 15px 10px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 16px;
+        text-transform: uppercase;
+        transition: color 0.3s;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+        color: #d4af37; /* dourado */
+    }
+
+    /* Barra de pesquisa */
+    .search-bar {
+        display: flex;
+        align-items: center;
+        background: #fff;
+        border-radius: 25px;
+        padding: 5px 12px;
+        border: 1px solid #ccc;
+        width: 220px;
+    }
+
+    .search-bar input {
+        border: none;
+        outline: none;
+        padding: 6px;
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .search-bar button {
+        background: none;
+        border: none;
+        color: #b8860b;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    /* Carrinho */
+    .cart {
+        position: relative;
+        color: #d4af37;
+        font-size: 22px;
+        cursor: pointer;
+    }
+
+    .cart span {
+        position: absolute;
+        top: -8px;
+        right: -10px;
+        background: #d4af37;
+        color: #fff;
+        font-size: 12px;
+        border-radius: 50%;
+        padding: 2px 6px;
+    }
+
+    /* Galeria */
+    .galeria {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+        padding: 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .produto {
+        background-color: #ffffff;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        padding: 15px;
+        text-align: center;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .produto img {
+        max-width: 100%;
+        border-radius: 8px;
+    }
+
+    .produto h3 {
+        margin: 10px 0 5px;
+        color: #444;
+    }
+
+    .produto p {
+        font-size: 16px;
+        color: #b8860b;
+        font-weight: bold;
+    }
+
+    h1 {
+        text-align: center;
+        color: #333;
+        margin-top: 30px;
+    }
+
+   
+
+</style>
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="cont.html">Contato</a>
+        <a href="cadastre.html">Cadastre-se</a>
+
+        <!-- Barra de pesquisa -->
+        <div class="search-bar">
+            <input type="text" placeholder="Buscar joias...">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+
+        <!-- Carrinho -->
+        <div class="cart">
+            <i class="fas fa-shopping-cart"></i>
+            <span>0</span>
+        </div>
+    </nav>
+
+    <h1>Nossas Joias</h1>
+
+    
+    <div class="galeria">
+        <div class="produto">
+            <img src="foto1.jpg">
+            <h3>Colar</h3>
+            <p>R$ 210,00</p>
+            <a href="op.html">Comprar</a>
+        </div>
+        <div class="produto">
+            <img src="Design sem nome (2).jpg">
+            <h3>Brincos de Argola Pequeno</h3>
+            <p>R$ 99,90</p>
+            <a href="2.html">Comprar</a>
+        </div>
+        <div class="produto">
+            <img src="Design sem nome (3).jpg">
+            <h3>Pulseira com Pingentes de Cruz</h3>
+            <p>R$ 139,90</p>
+            <a href="3.html">Comprar</a>
+        </div>
+        <div class="produto">
+            <img src="Design sem nome (4).jpg">
+            <h3>Colar</h3>
+            <p>R$ 239,90</p>
+            <a href="4.html">Comprar</a>
+        </div>
+        <div class="produto">
+            <img src="Design sem nome (5).jpg">
+            <h3>Brincos de Argola</h3>
+            <p>R$ 112,00</p>
+            <a href="5.html">Comprar</a>
+        </div>
+        <div class="produto">
+            <img src="Design sem nome (6).jpg">
+            <h3>Brinco de Coração</h3>
+            <p>R$ 109,90</p>
+            <a href="6.html">Comprar</a>
+        </div>
+        <div class="produto">
+            <img src="Design sem nome (7).jpg">
+            <h3>Pulseira Fina</h3>
+            <p>R$ 89,90</p>
+            <a href="7.html">Comprar</a>
+        </div>
+        <div class="produto">
+            <img src="Design sem nome (8).jpg">
+            <h3>Corrente Trançado</h3>
+            <p>R$ 299,90</p>
+            <a href="8.html">Comprar</a>
+        </div>
+        <div class="produto">
+            <img src="Design sem nome (9).jpg">
+            <h3>Brinco de Argola Trançado</h3>
+            <p>R$ 119,90</p>
+            <a href="9.html">Comprar</a>
+        </div>
+        <div class="produto">
+            <img src="Design sem nome (10).jpg">
+            <h3>Conjunto Pedra Natural</h3>
+            <p>R$ 239,90</p>
+            <a href="10.html">Comprar</a>
+        </div>
+    </div>
+
+</body>
+</html>

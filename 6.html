@@ -1,0 +1,107 @@
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Finalizar Pedido - Loja de Joias</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f5f2;
+      padding: 30px;
+      color: #333;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: auto;
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      color: #5c4433;
+      text-align: center;
+    }
+
+    .resumo {
+      background-color: #f4eee9;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 30px;
+    }
+
+    .resumo h2 {
+      margin-top: 0;
+      color: #5c4433;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    .botao {
+      margin-top: 30px;
+      width: 100%;
+      padding: 15px;
+      background-color: #bfa980;
+      border: none;
+      color: white;
+      font-size: 18px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .botao:hover {
+      background-color: #a8926d;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Finalizar Pedido</h1>
+
+    <div class="resumo">
+      <h2>Resumo do Pedido</h2>
+      <p><strong>Produto:</strong> <span id="nome-produto">Brinco de Coração</span></p>
+      <p><strong>Preço:</strong> <span id="preco-produto">R$ 109,90</span></p>
+    </div>
+
+    <form>
+      <label for="nome">Nome Completo</label>
+      <input type="text" id="nome" name="nome" required>
+
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="endereco">Endereço</label>
+      <input type="text" id="endereco" name="endereco" required>
+
+      <label for="pagamento">Forma de Pagamento</label>
+      <select id="pagamento" name="pagamento" required>
+        <option value="">Selecione...</option>
+        <option value="cartao">Cartão de Crédito</option>
+        <option value="boleto">Boleto Bancário</option>
+        <option value="pix">PIX</option>
+      </select>
+
+      <button type="submit" class="botao">Confirmar Pedido</button>
+    </form>
+  </div>
+
+  
+
+</body>
+</html>
